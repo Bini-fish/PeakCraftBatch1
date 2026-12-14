@@ -1,3 +1,5 @@
-## ruth t
+## Name: Ruth Taye
 
-## IdL 2836/18
+## ID Number: 2836/18
+
+## Department: Computer Science
